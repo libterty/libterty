@@ -56,10 +56,10 @@ A collection of reusable AI skills built from engineering management problems I'
 Node.js · TypeScript · Python · Golang
 
 **Cloud & Infrastructure**  
-AWS · GCP · Kubernetes · EKS · Docker · Pulumi · Helm
+AWS · GCP · Kubernetes · Helm · Ansible · Terraform · Pulumi
 
 **Data & Messaging**  
-PostgreSQL · Redis · Kafka · NSQ · OpenSearch · Milvus
+PostgreSQL · Redis · Kafka · NSQ · OpenSearch
 
 **AI Engineering**  
 RAG · Agent Systems · Vector Search · Hybrid Retrieval · Ollama · VoltAgent
