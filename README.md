@@ -30,10 +30,6 @@ I'm a Staff Engineer building production LLM agent platforms on AWS for enterpri
 
 A Terraform monorepo of 94 reusable AWS modules, versioned per module and published to an HCP Terraform private registry.
 
-### [Career Analyst KB](https://github.com/libterty/career-analyst-kb)
-
-An AI career analysis platform I built to experiment with **RAG, multi-agent workflows, and evidence-based decision making**.
-
 ### [Engineering Management Shared Skills](https://github.com/libterty/lib11-shared-skills)
 
 A collection of reusable AI skills built from engineering management problems I've encountered in practice.
