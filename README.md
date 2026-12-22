@@ -10,7 +10,7 @@ I'm a Staff Engineer building production LLM agent platforms on AWS for enterpri
 
 ### Floci — AWS emulation
 
-[**17 merged upstream pull requests**](https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged+author%3Alibterty), mostly in Bedrock Runtime and Bedrock.
+[**26 merged upstream pull requests**](https://github.com/floci-io/floci/pulls?q=is%3Apr+is%3Amerged+author%3Alibterty), mostly in Bedrock Runtime and Bedrock.
 
 - **A cli backend for Bedrock Runtime.** Added a [cli backend](https://github.com/floci-io/floci/pull/10593) that answers Converse and ConverseStream through a local command, then extended it to [InvokeModel](https://github.com/floci-io/floci/pull/10763) and [InvokeModelWithResponseStream](https://github.com/floci-io/floci/pull/10948). Apps can call Bedrock locally through a signed-in Claude Code or Codex, with no AWS account. First shipped in Floci 2.7.0.
 - **Behaving like AWS.** [Retry headers when the command throttles](https://github.com/floci-io/floci/pull/10764), [token count and latency headers](https://github.com/floci-io/floci/pull/11342), and [application inference profiles](https://github.com/floci-io/floci/pull/11149) looked up [in the request's Region](https://github.com/floci-io/floci/pull/11156).
